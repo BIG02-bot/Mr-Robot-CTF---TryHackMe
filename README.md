@@ -1,4 +1,3 @@
-# Mr-Robot-CTF---TryHackMe
 # 🕵️‍♂️ Mr Robot CTF — TryHackMe
 
 <p align="center">
